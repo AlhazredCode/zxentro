@@ -111,7 +111,7 @@ const CloseButton = styled(IconButton)({
 const menuItems = [
   { label: "Inicio", icon: HomeIcon, route: "/" },
   { label: "Blog", icon: PortfolioIcon, route: "/portfolio" },
-  { label: "Servicios", icon: ServicesIcon, route: "/services" },
+  { label: "Servicios", icon: ServicesIcon, route: "/servicios" },
 ]
 
 

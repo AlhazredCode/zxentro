@@ -1,0 +1,91 @@
+{
+    "categories": [
+      {
+        "id": "sociedad-de-valor",
+        "name": "Sociedad de Valor",
+        "description": "Consultas grupales y comunidades astrológicas para crecimiento personal y espiritual compartido.",
+        "services": [
+          {
+            "id": "circulo-lunar",
+            "title": "Círculo Lunar Mensual",
+            "description": "Reuniones grupales durante cada luna nueva para establecer intenciones y manifestar objetivos bajo la guía astrológica.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "retiro-astrologico",
+            "title": "Retiro Astrológico Estacional",
+            "description": "Experiencias inmersivas de 3 días para conectar con los ciclos naturales y tu carta natal en comunidad.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "club-lectura-cosmica",
+            "title": "Club de Lectura Cósmica",
+            "description": "Grupo de estudio mensual para explorar textos astrológicos clásicos y modernos con perspectiva práctica.",
+            "image": "/api/placeholder/300/200"
+          }
+        ]
+      },
+      {
+        "id": "consultorias-personalizadas",
+        "name": "Consultorías Personalizadas",
+        "description": "Sesiones individuales diseñadas específicamente para tus necesidades astrológicas y objetivos de vida.",
+        "services": [
+          {
+            "id": "carta-natal-completa",
+            "title": "Lectura de Carta Natal Completa",
+            "description": "Análisis profundo de tu carta natal con interpretación de planetas, casas, aspectos y tránsitos actuales.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "revolucion-solar",
+            "title": "Revolución Solar Anual",
+            "description": "Consulta especializada para entender las energías y oportunidades del nuevo año astrológico personal.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "sinastria-pareja",
+            "title": "Sinastría de Pareja",
+            "description": "Análisis de compatibilidad astrológica entre dos personas para mejorar la comprensión mutua.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "vocacion-astrologica",
+            "title": "Orientación Vocacional Astrológica",
+            "description": "Descubre tu propósito profesional y talentos naturales a través del análisis de tu carta natal.",
+            "image": "/api/placeholder/300/200"
+          }
+        ]
+      },
+      {
+        "id": "cursos",
+        "name": "Cursos",
+        "description": "Programas educativos estructurados para aprender astrología desde nivel básico hasta avanzado.",
+        "services": [
+          {
+            "id": "fundamentos-astrologia",
+            "title": "Fundamentos de Astrología",
+            "description": "Curso introductorio de 8 semanas para aprender los conceptos básicos de la astrología occidental.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "interpretacion-avanzada",
+            "title": "Interpretación Avanzada",
+            "description": "Programa intensivo para profundizar en técnicas de interpretación astrológica y consultoría profesional.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "astrologia-predictiva",
+            "title": "Astrología Predictiva",
+            "description": "Aprende técnicas de predicción astrológica incluyendo tránsitos, progresiones y revoluciones solares.",
+            "image": "/api/placeholder/300/200"
+          },
+          {
+            "id": "masterclass-lunar",
+            "title": "Masterclass: Ciclos Lunares",
+            "description": "Especialización en el trabajo con ciclos lunares para manifestación y crecimiento personal.",
+            "image": "/api/placeholder/300/200"
+          }
+        ]
+      }
+    ]
+  }
